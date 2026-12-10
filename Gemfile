@@ -9,5 +9,5 @@ group :development, :test do
   gem "rspec", "~> 3.0"
   gem "rubocop-jekyll", "~> 0.12"
   gem "simplecov", "~> 0.21"
-  gem "webmock", "~> 3.25"
+  gem "webmock", "~> 5.0"
 end
